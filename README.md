@@ -106,12 +106,6 @@ Requires JDK 11 or newer (the build targets Java 11).
 To log in to the development client, follow
 [Using Jagex Accounts](https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts).
 
-## TODO before publishing to the Plugin Hub
-
-- Replace the `TODO` author in `runelite-plugin.properties` and `LICENSE`.
-- Add an optimised `icon.png` (at most 48x72 px).
-- Add a `support=` URL to `runelite-plugin.properties` once the code is hosted.
-
 ## License
 
 [BSD 2-Clause](LICENSE)
